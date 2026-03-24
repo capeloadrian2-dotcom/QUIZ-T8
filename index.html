@@ -1,0 +1,177 @@
+<div id="q8wrap" style="font-family: Arial, sans-serif; background-color: #0d1b2a; border-radius: 12px; padding: 40px 44px 48px; max-width: 860px; margin: 0 auto; color: #e8e8e8;">
+
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+    <div style="background-color:#1a5276; border-radius:8px; padding:8px 16px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#ffffff;">Unidad 8</span>
+    </div>
+    <span style="font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#4a6680;">Quiz de Autoaprendizaje · Opción múltiple y clasificación</span>
+  </div>
+
+  <h2 style="font-family: Georgia, serif; font-size:32px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0; line-height:1.2;">Transporte de Carga: <em style="color:#e88c30; font-style:italic;">Normativa y Tecnología</em></h2>
+  <p style="font-size:14px; color:#7a9ab5; margin:0 0 28px 0;">6 preguntas · Opción múltiple · Documentos, MATPEL, tacógrafo y sistemas ADAS</p>
+
+  <div style="background-color:#111f30; border-radius:50px; height:6px; margin-bottom:32px; overflow:hidden;">
+    <div id="q8progress" style="background-color:#1a5276; height:6px; width:0%; border-radius:50px; transition:width 0.4s ease;"></div>
+  </div>
+
+  <!-- P1 -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2e86c1; margin:0 0 10px 0;">Pregunta 1 de 6 · Pesos y báscula</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">Circular con exceso de peso en una báscula de la ANT o el MTOP es una infracción grave. ¿Cuáles son sus consecuencias correctas?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q8check(1,'C','A')" id="q8p1A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Solo advertencia verbal, sin consecuencias inmediatas</button>
+        <button onclick="q8check(1,'C','B')" id="q8p1B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Multa económica únicamente, el vehículo puede continuar ruta</button>
+        <button onclick="q8check(1,'C','C')" id="q8p1C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Retención del vehículo, multa significativa y responsabilidad civil por daños a la infraestructura vial</button>
+        <button onclick="q8check(1,'C','D')" id="q8p1D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Pérdida inmediata y permanente de la licencia tipo E</button>
+      </div>
+      <div id="q8fb1" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q8fb1t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P2 -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2e86c1; margin:0 0 10px 0;">Pregunta 2 de 6 · Documentos obligatorios</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">Un agente de tránsito detiene a un conductor tipo E en ruta interurbana. ¿Cuál lista representa los documentos <strong style="color:#e88c30;">mínimos obligatorios</strong>?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q8check(2,'B','A')" id="q8p2A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Cédula de identidad y licencia de conducir</button>
+        <button onclick="q8check(2,'B','B')" id="q8p2B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Licencia tipo E, matrícula, SOAT vigente, RTV vigente y guía de remisión de la carga</button>
+        <button onclick="q8check(2,'B','C')" id="q8p2C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Licencia, pasaporte y contrato de trabajo con la empresa</button>
+        <button onclick="q8check(2,'B','D')" id="q8p2D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Solo la licencia de conducir y el seguro del vehículo</button>
+      </div>
+      <div id="q8fb2" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q8fb2t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P3 -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2e86c1; margin:0 0 10px 0;">Pregunta 3 de 6 · Materiales peligrosos MATPEL</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">¿Cuántas clases de MATPEL reconoce la ONU y qué documento de seguridad adicional debe portar el conductor para transportarlos?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q8check(3,'D','A')" id="q8p3A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) 5 clases — basta con la licencia tipo E estándar</button>
+        <button onclick="q8check(3,'D','B')" id="q8p3B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) 12 clases — se necesita un permiso especial del municipio</button>
+        <button onclick="q8check(3,'D','C')" id="q8p3C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) 9 clases — solo se necesita la matrícula del vehículo cisterna</button>
+        <button onclick="q8check(3,'D','D')" id="q8p3D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) 9 clases — se necesita certificación MATPEL y la ficha de datos de seguridad (MSDS)</button>
+      </div>
+      <div id="q8fb3" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q8fb3t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P4 -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2e86c1; margin:0 0 10px 0;">Pregunta 4 de 6 · Tacógrafo digital</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">¿Qué registra el tacógrafo digital y qué consecuencia tiene manipular sus datos?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q8check(4,'A','A')" id="q8p4A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Registra velocidad, tiempos de conducción/descanso y distancias. Manipularlo es una infracción grave sancionada por la ANT</button>
+        <button onclick="q8check(4,'A','B')" id="q8p4B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Registra solo la velocidad. Manipularlo no tiene consecuencias si la licencia está vigente</button>
+        <button onclick="q8check(4,'A','C')" id="q8p4C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Registra peso de la carga y consumo de combustible. Es opcional en vehículos privados</button>
+        <button onclick="q8check(4,'A','D')" id="q8p4D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Es un GPS que solo monitorea la ubicación del vehículo en tiempo real</button>
+      </div>
+      <div id="q8fb4" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q8fb4t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P5 -->
+  <div style="margin-bottom:22px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2e86c1; margin:0 0 10px 0;">Pregunta 5 de 6 · Sistemas ADAS</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 8px 0; line-height:1.6;">¿Qué sistema <strong style="color:#e88c30;">detecta y corrige automáticamente la tendencia al derrape o al vuelco</strong>?</p>
+      <div style="background-color:#0a1520; border:1px solid #1e3452; border-radius:8px; padding:12px 16px; margin-bottom:14px;">
+        <p style="font-size:12px; color:#5a7a9a; margin:0 0 6px 0; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">Referencia rápida ADAS:</p>
+        <p style="font-size:13px; color:#b0bec5; margin:0; line-height:1.7;"><strong style="color:#e88c30;">ABS</strong> = Anti-bloqueo de ruedas en frenada · <strong style="color:#e88c30;">EBS</strong> = Frenos electrónicos de mayor respuesta · <strong style="color:#e88c30;">LDWS</strong> = Alerta cambio involuntario de carril · <strong style="color:#e88c30;">FCWS</strong> = Alerta colisión frontal</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q8check(5,'C','A')" id="q8p5A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) ABS — Anti-bloqueo de frenos</button>
+        <button onclick="q8check(5,'C','B')" id="q8p5B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) EBS — Sistema electrónico de frenos</button>
+        <button onclick="q8check(5,'C','C')" id="q8p5C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) ESP — Control electrónico de estabilidad</button>
+        <button onclick="q8check(5,'C','D')" id="q8p5D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) LDWS — Alerta de cambio de carril</button>
+      </div>
+      <div id="q8fb5" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q8fb5t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P6 -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2e86c1; margin:0 0 10px 0;">Pregunta 6 de 6 · Restricciones de circulación</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">¿Cuál de las siguientes afirmaciones sobre restricciones de circulación para vehículos pesados en Ecuador es <strong style="color:#e88c30;">VERDADERA</strong>?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q8check(6,'D','A')" id="q8p6A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Las restricciones en feriados solo aplican el día central, no los días adyacentes</button>
+        <button onclick="q8check(6,'D','B')" id="q8p6B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Si el conductor desconoce una restricción, queda exento de la sanción</button>
+        <button onclick="q8check(6,'D','C')" id="q8p6C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Las restricciones son fijas y no pueden cambiar por obras o eventos especiales</button>
+        <button onclick="q8check(6,'D','D')" id="q8p6D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) El conductor debe consultar resoluciones vigentes de la ANT y municipios antes de salir, pues las restricciones pueden variar temporalmente</button>
+      </div>
+      <div id="q8fb6" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q8fb6t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="q8result" style="display:none; background-color:#111f30; border:2px solid #1a5276; border-radius:12px; padding:28px; text-align:center;">
+    <p style="font-size:14px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#2e86c1; margin:0 0 8px 0;">Resultado Final</p>
+    <p id="q8score" style="font-family:Georgia,serif; font-size:40px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0;"></p>
+    <p id="q8msg" style="font-size:15px; color:#8fafc8; margin:0 0 20px 0;"></p>
+    <button onclick="q8reset()" style="background-color:#1a5276; border:none; border-radius:8px; padding:12px 32px; color:#ffffff; font-size:14px; font-weight:700; cursor:pointer;">↺ Intentar de nuevo</button>
+  </div>
+</div>
+<script>
+(function(){
+  var q8data={
+    1:{correct:'C',msgs:{right:'✅ ¡Correcto! Exceso de peso genera: <strong style="color:#f0f0f0;">retención del vehículo, multa significativa y responsabilidad civil</strong> por daños a la infraestructura. Es infracción grave tipificada por la ANT y el MTOP.',wrong:'❌ Incorrecto. El exceso de peso conlleva retención del vehículo, multa y responsabilidad civil. No es una simple advertencia.'}},
+    2:{correct:'B',msgs:{right:'✅ ¡Correcto! Documentos mínimos: <strong style="color:#f0f0f0;">licencia tipo E, matrícula, SOAT vigente, RTV vigente y guía de remisión</strong>. La guía de remisión acredita el origen y destino legal de la carga.',wrong:'❌ Incorrecto. El paquete obligatorio incluye: licencia tipo E, matrícula, SOAT, RTV y guía de remisión. Solo algunos documentos no es suficiente.'}},
+    3:{correct:'D',msgs:{right:'✅ ¡Correcto! Son <strong style="color:#f0f0f0;">9 clases ONU</strong>. Se requiere certificación MATPEL, conocer el código de emergencia, portar la <strong style="color:#f0f0f0;">ficha MSDS</strong> y conocer protocolos de emergencia para derrames.',wrong:'❌ Incorrecto. Son 9 clases ONU. Además de la licencia tipo E se requiere certificación MATPEL y la ficha de datos de seguridad (MSDS) del material.'}},
+    4:{correct:'A',msgs:{right:'✅ ¡Correcto! El tacógrafo registra <strong style="color:#f0f0f0;">velocidad, tiempos de conducción/descanso y distancias</strong>. La ANT puede auditarlo. Manipularlo es una <strong style="color:#f0f0f0;">infracción grave</strong>.',wrong:'❌ Incorrecto. El tacógrafo registra velocidad, tiempos de conducción/descanso Y distancias. Su manipulación es una infracción grave sancionada por la ANT.'}},
+    5:{correct:'C',msgs:{right:'✅ ¡Correcto! El <strong style="color:#f0f0f0;">ESP (Control Electrónico de Estabilidad)</strong> detecta y corrige automáticamente derrape o vuelco. ABS = anti-bloqueo frenos; EBS = frenos electrónicos; LDWS = alerta carril; FCWS = alerta colisión.',wrong:'❌ Incorrecto. La función de corregir derrape/vuelco es del <strong style="color:#f0f0f0;">ESP</strong>. El ABS evita bloqueo de ruedas; el LDWS vigila el carril; el EBS optimiza frenado.'}},
+    6:{correct:'D',msgs:{right:'✅ ¡Correcto! El conductor <strong style="color:#f0f0f0;">debe consultar antes de salir</strong> las resoluciones de la ANT y municipios. Las restricciones pueden variar por obras, eventos o emergencias. El desconocimiento no exime de sanción.',wrong:'❌ Incorrecto. El desconocimiento NO exime de sanción. Las restricciones sí pueden cambiar temporalmente. Siempre hay que verificar antes de salir.'}}
+  };
+  var q8sc=0,q8ans={};
+  window.q8check=function(q,correct,chosen){
+    if(q8ans[q]) return;
+    q8ans[q]=chosen;
+    var d=q8data[q],ok=(chosen===correct);
+    if(ok) q8sc++;
+    ['A','B','C','D'].forEach(function(o){
+      var b=document.getElementById('q8p'+q+o);if(!b)return;
+      b.style.cursor='default';
+      if(o===correct){b.style.backgroundColor='#0d3322';b.style.borderColor='#27ae60';b.style.color='#2ecc71';}
+      else if(o===chosen&&!ok){b.style.backgroundColor='#3a1010';b.style.borderColor='#c0392b';b.style.color='#e74c3c';}
+    });
+    var fb=document.getElementById('q8fb'+q),fbt=document.getElementById('q8fb'+q+'t');
+    fb.style.display='block';fb.style.borderLeftColor=ok?'#27ae60':'#c0392b';
+    fbt.innerHTML='<span style="color:'+(ok?'#7ecfa0':'#e08080')+'">'+d.msgs[ok?'right':'wrong']+'</span>';
+    document.getElementById('q8progress').style.width=(Object.keys(q8ans).length/6*100)+'%';
+    if(Object.keys(q8ans).length===6){setTimeout(function(){
+      document.getElementById('q8result').style.display='block';
+      document.getElementById('q8score').textContent=q8sc+' / 6';
+      var p=(q8sc/6)*100;
+      document.getElementById('q8msg').textContent=p===100?'🏆 ¡Excelente! Dominas la normativa de carga y tecnología del transporte.':p>=67?'👍 Buen resultado. Repasa los temas donde fallaste.':'📖 Revisa la Unidad 8: documentos, MATPEL, tacógrafo y sistemas ADAS.';
+    },600);}
+  };
+  window.q8reset=function(){
+    q8sc=0;q8ans={};
+    document.getElementById('q8progress').style.width='0%';
+    document.getElementById('q8result').style.display='none';
+    for(var q=1;q<=6;q++){
+      var fb=document.getElementById('q8fb'+q);if(fb)fb.style.display='none';
+      ['A','B','C','D'].forEach(function(o){
+        var b=document.getElementById('q8p'+q+o);
+        if(!b)return;
+        b.style.backgroundColor='#1a2e42';b.style.borderColor='#2c4260';b.style.color='#c8d6e5';b.style.cursor='pointer';
+      });
+    }
+  };
+})();
+</script>
